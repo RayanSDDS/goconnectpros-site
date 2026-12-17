@@ -1,0 +1,86 @@
+# ConnectPros Group
+
+> Independent B2B introduction service in the United States, run by Rayan El Assadi. ConnectPros reads public records (nurse staffing payroll records, trademark filings, school E-Rate requests, permits, bids, citations, registrations) to find organizations that are about to buy, then puts one vetted supplier that already does that work in front of them while they are still deciding. The buyer is never charged. The supplier pays a fixed fee, stated in writing before any introduction. No commission, no percentage.
+
+## How it works
+
+- The buyer confirms in writing that its need is still open, checked against the public record.
+- The fee is stated in writing in the email to the supplier; the supplier pays by card through Stripe, and paying confirms the terms.
+- One email thread with the buyer and the supplier.
+
+## Markets (fourteen US B2B markets, each running on public records)
+
+- Nursing and healthcare staffing: state-licensed agencies filling shifts at Medicare-certified care facilities.
+- Apparel printing: print shops and embroiderers meeting new clothing brands (USPTO trademark filings).
+- School connectivity (E-Rate): internet and network providers meeting federal buying windows.
+- Technical recruiting: search and staffing for engineering and product roles.
+- Solar and energy services: installers and service crews for large buildings.
+- Workplace and environmental compliance: EHS specialists for facilities recently cited by OSHA or the EPA.
+- Food safety and ingredients: labs, copackers and distributors for certified food makers.
+- Roadway signage and traffic signals: contractors for city and county road work.
+- Airport paving: runway and taxiway contractors bidding FAA-funded work.
+- Trucking and freight finance: factoring, insurance and compliance firms for newly registered carriers.
+- Oilfield services: field crews and contractors for active drilling operators.
+- Seasonal labor (H-2B): roofing and trade employers working with H-2B specialists.
+- Rural health care connectivity: network providers for rural clinics and hospitals (USAC Rural Health Care Program).
+- Commercial cleaning: local cleaning companies for national facility-services firms.
+
+## Key pages
+
+- [Home](https://connectprosgroup.com/): how the introduction service works, the fourteen markets, and the fixed fee.
+- [Research: The 28-day window, open E-Rate requests by state](https://connectprosgroup.com/research-erate): state-by-state view of open school requests, by Rayan, ConnectPros Research, November 2026.
+- [Research: State of E-Rate, FY2027 bidding season, Q4 2026](https://connectprosgroup.com/research-state-of-erate-q4-2026): quarterly report from USAC Open Data (16 Nov 2026). Key facts: 3,038 FY2027 Form 470s so far (-28.6% vs last year); 75.8% of last season arrived Dec-Mar; 1,885 requests still before their signing date; 552 funded providers without a 2026 SPAC ($39.6M).
+- [Research: State of Rural Health Care (USAC), FY2027 bidding season, Q4 2026](https://connectprosgroup.com/research-rural-health-care-q4-2026): quarterly report from USAC Open Data (16 Nov 2026). Key facts: 2,932 FY2027 requests for services posted (+12.1% vs last year); 1,271 still inside their 28-day posting window; $582.5M committed for FY2026, 61.6% to Alaska sites.
+- [Research: State of Airport Improvement Program grants, FY2026 in review, Q4 2026](https://connectprosgroup.com/research-airports-q4-2026): quarterly report from FAA AIP grant lists (16 Nov 2026). Key facts: 1,513 FY2026 AIP grants, $3,862.7M; 71.1% to runway, taxiway and apron pavement; 75.1% of dollars announced July-September 2026.
+- [Research: State of H-2B seasonal labor, roofing and all industries, FY2026 in review, Q4 2026](https://connectprosgroup.com/research-h2b-roofing-q4-2026): quarterly report from DOL OFLC H-2B Disclosure Data (16 Nov 2026). Key facts: 266,330 H-2B workers certified in FY2026 (+14.6%); 3,300 roofing workers certified (+16.8%); 37.6% of roofing applications withdrawn, denied or rejected.
+- [Research: State of nursing home agency staffing, Q2 2026 payroll data, Q4 2026](https://connectprosgroup.com/research-nursing-homes-q4-2026): quarterly report from CMS Payroll Based Journal (16 Nov 2026). Key facts: 22.57M agency floor staff hours in Q2 2026 (-8.8% vs Q2 2025), 5.66% of floor hours; 7,476 homes (51.7%) used agency staff; NY, PA and NJ hold 33.3%.
+- [Research: State of drug shortages and pharmacy supply, Q4 2026](https://connectprosgroup.com/research-pharmacy-q4-2026): quarterly report from the FDA drug shortage list, FDA wholesale distributor register and HHS ECP list (16 Nov 2026). Key facts: 68 medicines and 1,107 presentations in shortage; 73.7% of shortage presentations are injections; 1,727 wholesale distributor facilities reported for 2026.
+- [Research: State of skilled-worker hiring filings in Dallas-Fort Worth, FY2026 in review, Q4 2026](https://connectprosgroup.com/research-dallas-hiring-q4-2026): quarterly report from DOL OFLC LCA Disclosure Data (16 Nov 2026). Key facts: 42,625 certified H-1B/H-1B1/E-3 LCAs in DFW from 7,783 employers; 9,370 in July-September 2026; 84.6% of employers filed five or fewer.
+- [Research: State of oil and gas drilling activity in Texas, January to October 2026, Q4 2026](https://connectprosgroup.com/research-oil-gas-q4-2026): quarterly report from Railroad Commission of Texas summaries and the FMCSA register (16 Nov 2026). Key facts: 6,431 new-drill permits (+12.9%); 8,189 wells plugged (+18.1%); 51,486 active carriers hauling oilfield equipment.
+- [Research: State of large-building electricity use for commercial solar, Los Angeles and Boston, Q4 2026](https://connectprosgroup.com/research-solar-q4-2026): quarterly report from Los Angeles EBEWE and Boston BERDO benchmarking data (16 Nov 2026). Key facts: 3,003 LA non-residential buildings used 3,346M kWh in 2024; 735 of them used 81.3%; 49 Boston buildings in "Action Needed" in the first compliance year.
+- [Research: State of sign, pavement marking and traffic signal bidding, Texas DOT, Q4 2026](https://connectprosgroup.com/research-traffic-signals-q4-2026): quarterly report from TxDOT bid tabulations on data.texas.gov (16 Nov 2026). Key facts: 130 jobs in January-October 2026, $114.6M at the lowest bid; 20.8% drew two bidders or fewer; median gap of 8.4% between first and second bid.
+- [Research: State of new trucking carriers, 2026 registrations through mid-November, Q4 2026](https://connectprosgroup.com/research-trucking-new-carriers-q4-2026): quarterly report from the FMCSA motor carrier census (17 Nov 2026). Key facts: 163,190 carriers added Jan 1-Nov 15, 2026; 73.6% authorized for hire; 57.5% with a single power unit; TX, CA and FL 30.8%.
+- [Research: State of certified U.S. food makers (USDA Organic handlers), snapshot of August 22, 2026, Q4 2026](https://connectprosgroup.com/research-food-safety-q4-2026): quarterly report from the USDA Organic Integrity Database (17 Nov 2026). Key facts: 7,254 certified handling operations in 52 states and territories; 42.7% with a status dated 2024 or later; 828 copackers (11.4%); 1,034 food safety service providers.
+- [Research: State of OSHA serious, willful and repeat citations, January 21 to September 18, 2026, Q4 2026](https://connectprosgroup.com/research-osha-citations-q4-2026): quarterly report from OSHA Enforcement Data (17 Nov 2026). Key facts: 53,215 items on 19,216 inspections; $199.2M current penalties; construction 45.1% of items; fall protection (1926.501) 4,609 items.
+- [Research: State of EPA hazardous waste (RCRA) and Superfund (CERCLA) enforcement cases, 2026 to date, Q4 2026](https://connectprosgroup.com/research-epa-enforcement-q4-2026): quarterly report from EPA ECHO (17 Nov 2026). Key facts: 290 federal cases settled Jan 1-Nov 17, 2026; $8.45M federal penalties on 204 cases; $51.2M cost recovery; median penalty $6,403.
+- [Research: Who loses public sign, striping and signal contracts](https://connectprosgroup.com/research-signs): public procurement signals for road and signal contractors.
+- [Memo, On buying windows](https://connectprosgroup.com/memo): why timing matters in an introduction.
+- [The request is not the deal. The 28 days are.](https://connectprosgroup.com/thesis-1): why the 28-day E-Rate waiting period is the real market.
+- [Why one school contract in five gets a single bid](https://connectprosgroup.com/thesis-2): thin bid lists on school contracts.
+- [Terms of service](https://connectprosgroup.com/terms) and [Privacy policy](https://connectprosgroup.com/privacy).
+
+
+## Case studies
+
+- [A recruiting firm adds $105K in a quarter](https://connectprosgroup.com/case-ai-recruiting): $105K in added revenue in one quarter.
+- [A beauty brand meets a salon choosing its first suppliers](https://connectprosgroup.com/case-beauty-brand-new-salon): Introduction to a new California salon asking for a catalog and wholesale prices.
+- [A food manufacturer finds a honey supplier that can ship by the truckload](https://connectprosgroup.com/case-bulk-honey-supplier): Introduction between a granola maker and a commercial beekeeper.
+- [A Florida café finds a local roaster for its house espresso](https://connectprosgroup.com/case-cafe-espresso-roaster): Introduction between a café building its own espresso and a regional roaster.
+- [A chemical supplier meets a car wash operator adding sites](https://connectprosgroup.com/case-car-wash-chemicals): Introduction to a multi-site operator comparing chemical costs.
+- [A cleaning company meets an Airbnb owner who needed more turnover help](https://connectprosgroup.com/case-cleaning-airbnb-owner): Introduction to an owner of several rentals, including an eight-bedroom duplex.
+- [A language learning platform for kids adds five clients in 48 days](https://connectprosgroup.com/case-edtech-clients): Five new clients in 48 days.
+- [An ERP consultant meets a company leaving its old accounting software](https://connectprosgroup.com/case-erp-migration-consultant): Introduction to a business choosing a replacement for Microsoft Dynamics GP.
+- [An esports organization adds €70K in three months](https://connectprosgroup.com/case-esports): €70K in new revenue in three months.
+- [A healthcare AI company adds three to four healthcare clients](https://connectprosgroup.com/case-healthcare-ai-clients): Three to four new healthcare clients.
+- [A healthcare technology company signs two partnerships in 60 days](https://connectprosgroup.com/case-healthcare-tech-partners): Two partnerships worth $35K in 60 days.
+- [An industrial automation company adds $85K in a quarter](https://connectprosgroup.com/case-industrial-automation): $85K in added revenue in one quarter.
+- [A staffing agency for industrial and technical roles makes 22 placements in 55 days](https://connectprosgroup.com/case-industrial-staffing-placements): 22 placements in 55 days.
+- [A Dallas–Fort Worth cleaning company meets a team sourcing vendors](https://connectprosgroup.com/case-janitorial-vendor-team): Introduction to a company onboarding local janitorial providers.
+- [A Korean food brand and a US importer, matched on origin](https://connectprosgroup.com/case-korean-food-importer): Qualified match between a Korean packaged-food brand and a US importer.
+- [A licensed grower finds a testing lab that collects samples and returns results fast](https://connectprosgroup.com/case-licensed-grower-testing-lab): Introduction between a California grower and a licensed testing laboratory.
+- [A staffing firm serving manufacturers makes 39 placements in a quarter](https://connectprosgroup.com/case-manufacturing-staffing): 39 placements in a single quarter.
+- [Three introductions for a nanofiber technology company in about 43 days](https://connectprosgroup.com/case-nanofiber-materials): Three commercial introductions in about 43 days.
+- [A Maryland nurse staffing agency meets a nursing home short on nurses](https://connectprosgroup.com/case-nurse-staffing-maryland): Introduction to a nursing home with open RN, LPN and nursing assistant shifts.
+- [A carton maker meets a cookie brand needing a second supplier](https://connectprosgroup.com/case-packaging-cookie-brand): Introduction between a gift-box buyer and a California carton manufacturer.
+- [A pharmaceutical wholesaler meets a 60-clinic healthcare network](https://connectprosgroup.com/case-pharma-healthcare-network): Introduction to a healthcare network running more than 60 clinics.
+- [Six introductions for a plastics conversion plant in 120 days](https://connectprosgroup.com/case-plastics-conversion): Six commercial introductions in 120 days for an industrial recycling site.
+- [A California print shop gets a first-collection order to price](https://connectprosgroup.com/case-print-shop-first-collection): Introduction to a clothing brand pricing a 400–600-piece production run.
+- [A production studio meets a footwear brand preparing a launch](https://connectprosgroup.com/case-production-footwear-launch): Introduction to a footwear brand launching a collection across two events.
+- [A Florida technology company meets a school district buying Wi-Fi](https://connectprosgroup.com/case-school-network-florida): Introduction to a school district buying 1,510 Wi-Fi 7 access points.
+- [A seafood distributor meets a newly opened restaurant](https://connectprosgroup.com/case-seafood-restaurant): Introduction to a restaurant asking prices for sea bass, shrimp and octopus.
+- [A functional drink brand meets a sports nutrition distributor](https://connectprosgroup.com/case-sports-nutrition-distributor): Introduction to a distributor looking for non-stimulant and ready-to-drink products.
+- [Six qualified introductions for a wealth advisory firm in 45 days](https://connectprosgroup.com/case-wealth-advisory): Six introductions in 45 days, inside the firm's existing client profile.
+
+## Company
+
+ConnectPros Group is an independent introduction service run by Rayan. It operates fully in writing: no calls, no commissions, a fixed fee stated in writing before any introduction. LinkedIn: https://www.linkedin.com/company/connectprosgroup and https://www.linkedin.com/in/rayan-el-assadi-810509278/
